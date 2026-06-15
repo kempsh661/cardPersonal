@@ -1,0 +1,47 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #f5f7fa,
+        #c3cfe2
+    );
+}
+
+.card{
+    width: 350px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    border: none;
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0,0.15);
+
+}
+.card p{
+    color: #555;
+    font-size: 0.95rem;
+}
+.card h2{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.foto-perfil{
+     width: 160px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    margin: 25px auto 15px;
+    display: block;
+    border: 4px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+.btn{
+    transition: .3s;
+    border-radius: 10px;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
